@@ -17,15 +17,15 @@
   "dependencies": {
     "@4hse/astro-llms-txt": "^1.0.5",
     "@astrojs/cloudflare": "^14.4.11",
-    "@astrojs/react": "^6.0.6",
+    "@astrojs/react": "^7.1.10",
     "@astrojs/sitemap": "^3.7.7",
-    "@emdash-cms/cloudflare": "^0.34.0",
+    "@emdash-cms/cloudflare": "^1.7.1",
     "@emdash-cms/plugin-forms": "^0.2.16",
     "@emdash-cms/plugin-webhook-notifier": "^0.2.4",
     "astro": "^7.5.0",
     "astro-google-analytics": "^1.0.3",
     "astro-iubenda": "^0.5.1",
-    "emdash": "^0.34.0",
+    "emdash": "^1.7.1",
     "emdash-popcase": "^0.3.1",
     "react": "19.2.8",
     "react-dom": "19.2.8"
