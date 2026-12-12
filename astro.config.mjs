@@ -29,6 +29,7 @@ import { cloudflareEmail } from "@emdash-cms/cloudflare/plugins";
 import iubenda from "astro-iubenda";
 import astroLlmsTxt from "@4hse/astro-llms-txt";
 import sitemap from "@astrojs/sitemap";
+import { popcase, popcaseIntegration } from "emdash-popcase";
 
 export default defineConfig({
 	output: "server",
@@ -41,6 +42,7 @@ export default defineConfig({
 	integrations: [
 		react(),
 		sitemap(),
+		popcaseIntegration(),
 		emdash({
 			database: d1({ binding: "DB", session: "auto" }),
 			storage: r2({ 
@@ -58,6 +60,7 @@ export default defineConfig({
 					replyTo: "mfcollins3@me.com",
 					binding: "EMAIL",
 				}),
+				popcase(),
 			],
 			sandboxed: [webhookNotifier],
 			sandboxRunner: sandbox(),
