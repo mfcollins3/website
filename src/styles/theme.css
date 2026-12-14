@@ -47,6 +47,8 @@ IN THE SOFTWARE.
 */
 
 :root {
+	/* @plugdash/codeblock uses its own font stack; match the site's mono face. */
+	--plugdash-codeblock-font: var(--font-mono);
 }
 
 .nav-admin {

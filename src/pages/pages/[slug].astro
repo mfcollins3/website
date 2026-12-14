@@ -73,7 +73,7 @@ if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
 		color: var(--color-muted);
 	}
 
-	.page-content :global(pre) {
+	.page-content :global(pre:not(.shiki)) {
 		margin: 1.5em 0;
 		padding: var(--spacing-4);
 		background: var(--color-surface);
