@@ -30,6 +30,7 @@ import iubenda from "astro-iubenda";
 import astroLlmsTxt from "@4hse/astro-llms-txt";
 import sitemap from "@astrojs/sitemap";
 import { popcase, popcaseIntegration } from "emdash-popcase";
+import { codeblockPlugin, DEFAULT_LANGS } from "@plugdash/codeblock";
 
 export default defineConfig({
 	output: "server",
@@ -61,6 +62,10 @@ export default defineConfig({
 					binding: "EMAIL",
 				}),
 				popcase(),
+				codeblockPlugin({
+					lineNumbers: true,
+					langs: [...DEFAULT_LANGS, "csharp"],
+				}),
 			],
 			sandboxed: [webhookNotifier],
 			sandboxRunner: sandbox(),

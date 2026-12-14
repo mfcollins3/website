@@ -22,6 +22,7 @@
     "@emdash-cms/cloudflare": "^1.7.1",
     "@emdash-cms/plugin-forms": "^0.2.16",
     "@emdash-cms/plugin-webhook-notifier": "^0.2.4",
+    "@plugdash/codeblock": "^0.4.0",
     "astro": "^7.5.0",
     "astro-google-analytics": "^1.0.3",
     "astro-iubenda": "^0.5.1",
